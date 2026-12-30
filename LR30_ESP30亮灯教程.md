@@ -1,5 +1,5 @@
 # LR30-ESP30-Demo
-LR模块+ESP32+Arduino示例代码
+LR模块+ESP30+Arduino示例代码
 
 ```
 void setup() {
