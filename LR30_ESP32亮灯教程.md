@@ -1,4 +1,4 @@
-# LR30-ESP32-Demo
+# LR30-ESP30-Demo
 LR模块+ESP32+Arduino示例代码
 
 ```
